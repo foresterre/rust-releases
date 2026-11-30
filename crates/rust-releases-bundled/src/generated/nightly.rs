@@ -40,7 +40,7 @@ impl Release {
 }
 
 #[rustfmt::skip]
-static RELEASES: [Release; 3685] = [
+static RELEASES: [Release; 3686] = [
     Release::new(2016, 3, 8, 151),
     Release::new(2016, 3, 9, 151),
     Release::new(2016, 3, 11, 151),
@@ -3726,6 +3726,7 @@ static RELEASES: [Release; 3685] = [
     Release::new(2026, 11, 26, 1),
     Release::new(2026, 11, 28, 1),
     Release::new(2026, 11, 29, 1),
+    Release::new(2026, 11, 30, 1),
 ];
 
 static TABLES: Tables = Tables {

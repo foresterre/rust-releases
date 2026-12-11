@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.1.89 - 2026-12-11
+
+### Changed
+
+- Updated the bundled release data
+
 ## 0.1.88 - 2026-12-10
 
 ### Changed

@@ -3,5 +3,5 @@
 use rust_releases_core::rust_release::date::Date;
 
 pub fn generated_on() -> Date {
-    Date::new(2027, 1, 1)
+    Date::new(2027, 1, 2)
 }
